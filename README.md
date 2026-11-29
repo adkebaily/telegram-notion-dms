@@ -55,3 +55,5 @@ The orientation benchmark needs your own photos in `worker/eval/` (`labels.json`
 ## Stack
 
 n8n, PostgreSQL, Python, FastAPI, OpenCV, Gemini API, Tesseract / OCRmyPDF, Ghostscript, pikepdf, Pyrogram, Notion API, Podman Compose.
+
+Developed with AI assistance (Claude Code).
